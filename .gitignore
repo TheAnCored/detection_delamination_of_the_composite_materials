@@ -1,0 +1,9 @@
+*.db
+*.rdp
+mlartifacts/
+datasets/
+run_*/
+*.txt
+models/
+*.npy
+datasets_prepared/
